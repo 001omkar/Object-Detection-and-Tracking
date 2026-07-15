@@ -1,23 +1,24 @@
 # Object Detection and Tracking
 
-This project performs real-time object detection and tracking using YOLOv8 and SORT.
+## GitHub Repository
 
-## Features
+https://github.com/YourUsername/Object-Detection-and-Tracking
 
-- Real-time webcam detection
-- YOLOv8 object detection
-- SORT object tracking
-- Bounding boxes
-- Tracking IDs
+## How to Run
 
-## Technologies Used
+1. Clone the repository
 
-- Python
-- OpenCV
-- Ultralytics YOLOv8
-- SORT
+```bash
+git clone https://github.com/YourUsername/Object-Detection-and-Tracking.git
+```
 
-## Run
+2. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Run the project
 
 ```bash
 python main.py
