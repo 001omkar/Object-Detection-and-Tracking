@@ -138,9 +138,4 @@ scipy
 - Speed estimation
 - Video file support
 - Save tracking results
----
-## ⭐ GitHub Repository
 
-https://github.com/YourUsername/Object-Detection-and-Tracking
-
-If you found this project helpful, consider giving it a ⭐ on GitHub.
